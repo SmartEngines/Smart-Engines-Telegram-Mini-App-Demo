@@ -1,0 +1,16 @@
+{
+  "name": "Smart Engines Demo Mini App",
+  "short_name": "Smart Engines",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Mini app for Smart Engines OCR demo",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "152x152",
+      "type": "image/png"
+    }
+  ]
+}

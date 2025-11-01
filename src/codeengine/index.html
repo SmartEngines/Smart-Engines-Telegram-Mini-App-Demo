@@ -1,0 +1,97 @@
+<!-- Copyright (c) 2016-2025, Smart Engines Service LLC -->
+<!-- All rights reserved. -->
+
+<!doctype html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8"/>
+  <link rel="icon" type="image/png" href="/favicon.png"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="152x152">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/scan.css">
+  <link rel="manifest" href="/manifest.json">
+  <title>CodeEngine demo</title>
+</head>
+
+<body>
+<div class="wrapper">
+  <div class="breadcrumbs">
+    <a href="/">
+      <img src="/assets/arrow-left.svg" alt="arrow left"> Назад
+    </a>
+  </div>
+
+  <div class="type-bankcard">
+    <h1>Банковская карта</h1>
+  </div>
+  <div class="type-qr">
+    <h1>QR и другие баркоды</h1>
+  </div>
+
+  <div class="pb-2">
+    <select id="camera-select" class="camera-select" name="camera-select"></select>
+  </div>
+
+  <div class="canvas-wrapper">
+    <div class="countdown-wrapper">
+    <canvas id="canvas-overlay" class="canvas-overlay"></canvas>
+    <canvas id="canvas" class="canvas"></canvas>
+    <div class="curtain" id="curtain"></div>
+    <div id="loader" class="loader">
+      <img src="/assets/spinner-green.svg" class="spinner" alt="loading spinner"/>
+    </div>
+    <button id="scan-button" class="button scan-button" type="button">
+      Сканировать&nbsp;документ
+    </button>
+    </div>
+    <div id="wasm-log" class="wasm-log"></div>
+  </div>
+
+  <div id="result-wrapper" class="result-wrapper">
+    <h2>Результат сканирования</h2>
+    <div class="element pb-2" id="output"></div>
+  </div>
+
+  <video id="video" class="video" playsinline muted autoplay></video>
+</div>
+
+<div id="debug-wrapper" class="debug-wrapper">
+  <div class="debug-camera-buttons-wrapper pb-2">
+    <button id="front-camera-select" class="button">front</button>
+    <button id="rear-camera-select" class="button">rear</button>
+  </div>
+  <div id="debug-cameras" class="debug-cameras pb-2"></div>
+  <div id="debug-log" class="debug-log"></div>
+  <div id="debug-image-log" class="debug-image-log"></div>
+</div>
+
+<div class="footer py-4">
+  <span id="version"></span>
+</div>
+
+<script type="text/javascript">
+const script = document.createElement("script")
+script.src = "/codeengine/app.js"
+script.type = "module"
+document.head.appendChild(script)
+</script>
+
+<!-- Scan result templates -->
+<template id="output-field-template">
+  <div class="output-data">
+    <b></b>
+    <span></span>
+    <span></span>
+  </div>
+</template>
+
+<template id="output-attr-template">
+  <div class="output-data">
+    <b>Атрибуты:</b>
+    <ul></ul>
+  </div>
+</template>
+
+</body>
+</html>

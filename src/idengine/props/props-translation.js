@@ -1,0 +1,37 @@
+export default {
+  // passport
+  authority: "Учреждение",
+  authority_code: "Код подразделения",
+  birthdate: "Дата рождения",
+  birthplace: "Место рождения",
+  gender: "Пол",
+  issue_date: "Дата выдачи",
+  name: "Имя",
+  number: "Номер",
+  patronymic: "Отчество",
+  series: "Серия",
+  surname: "Фамилия",
+  // passport images
+  photo: "Фотография",
+  "rus.passport.national:page2": "Страница 2",
+  "rus.passport.national:page3": "Страница 3",
+  authority_signature: "Подпись выдавшего",
+  signature: "Личная подпись",
+  // registration
+  region: "Регион",
+  city: "Город",
+  street: "Улица",
+  house: "Дом",
+  apartment: "Квартира",
+  last_stamp_type: "Тип штампа",
+  deregistration__authority_0: "Учреждение",
+  deregistration__authority_code_0: "Код подразделения",
+  deregistration__date_0: "Дата",
+  deregistration__type_0: "Вид штампа",
+  type: "Вид штампа",
+  registration_date: "Дата",
+  // registration images
+  "rus.passport.registration:printed_0": "Регистрация",
+  "rus.passport.registration:handwritten_type1_0": "Регистрация",
+  "rus.passport.deregistration:printed_0": "Снятие с регистрационного учёта",
+}
